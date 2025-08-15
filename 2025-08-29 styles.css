@@ -1,0 +1,62 @@
+body {
+  font-family: sans-serif;
+  margin: 2px;
+  padding: 2px;
+  font-size: 11px;
+}
+
+.loading {
+  text-align: center;
+  margin-bottom: 0.5rem;
+  font-style: italic;
+  color: gray;
+}
+
+#searchInput {
+  margin-bottom: 5px;
+  padding: 2px;
+  font-size: 11px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 2px;
+  text-align: left;
+  word-break: break-word;
+}
+
+th {
+  background-color: #f0f0f0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+tr.new-entry td {
+  background-color: #e0ffe0;
+  animation: fadeIn 1s ease-in;
+}
+
+mark {
+  background-color: yellow;
+  padding: 0 2px;
+}
+
+@keyframes fadeIn {
+  from { background-color: #c4ffc4; }
+  to { background-color: #e0ffe0; }
+}
+
+@media (max-width: 600px) {
+  th, td {
+    font-size: 11px;
+    padding: 2px;
+  }
+}
